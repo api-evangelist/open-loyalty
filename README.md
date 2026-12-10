@@ -86,11 +86,35 @@ Everything profiled for Open Loyalty is published on APIs.io rather than in this
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Open Loyalty Webhooks](https://apis.io/asyncapis/open-loyalty/open-loyalty-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Open Loyalty Agentic Access](https://apis.io/agentic-access/open-loyalty/open-loyalty-agentic-access/)
+
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [Campaign](https://apis.io/schemas/open-loyalty/open-loyalty-campaign/)
+- [Customer](https://apis.io/schemas/open-loyalty/open-loyalty-customer/)
+- [CustomerRegistration](https://apis.io/schemas/open-loyalty/open-loyalty-customer-registration/)
+- [EarningRule](https://apis.io/schemas/open-loyalty/open-loyalty-earning-rule/)
+- [Level](https://apis.io/schemas/open-loyalty/open-loyalty-level/)
+- [PointsTransfer](https://apis.io/schemas/open-loyalty/open-loyalty-points-transfer/)
+- [Transaction](https://apis.io/schemas/open-loyalty/open-loyalty-transaction/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Open Loyalty Context](https://apis.io/jsonld/open-loyalty/open-loyalty-context/)
 
 #### Collections (8)
 
@@ -104,6 +128,12 @@ Postman and Open Collection request collections.
 - [Open Loyalty REST Authorization Rewards API](https://apis.io/collections/open-loyalty/open-open-loyalty-rewards-api/)
 - [Open Loyalty REST Authorization Tiers API](https://apis.io/collections/open-loyalty/open-open-loyalty-tiers-api/)
 - [Open Loyalty REST Authorization Transactions API](https://apis.io/collections/open-loyalty/open-open-loyalty-transactions-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Open Loyalty API Rules](https://apis.io/rules/open-loyalty/open-loyalty-rules/)
 
 #### Security (2)
 
@@ -136,23 +166,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.openloyalty.io)
 - [Documentation](https://docs.openloyalty.io/en/latest/api/)
+- [Getting started](https://help.openloyalty.io/getting-started)
+- [API reference](https://apidocs.openloyalty.io/)
+- [Pricing](https://www.openloyalty.io/pricing)
+- [Support](https://help.openloyalty.io/)
+- [Changelog](https://help.openloyalty.io/whats-new)
 - [Blog](https://www.openloyalty.io/insider)
+- [Privacy policy](https://www.openloyalty.io/privacy-policy)
 - [GitHub](https://github.com/OpenLoyalty)
+- [Status](https://status.openloyalty.io/)
 
 ## API Evangelist rating
 
-**Kin Score 26.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 45.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 73.2 |
+| Contract quality | 51.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 35.2 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 22.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,15 +205,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/open-loyalty/](https://apis.io/providers/open-loyalty/).
 
